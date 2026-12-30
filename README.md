@@ -3,4 +3,4 @@
 ## 🚀 Live Demo
 
 🌐 **Live project:**  
-👉 [https://antoleod.github.io/Flowlyne/](https://antoleod.github.io/Flowlyne/)
+👉 [https://oryxen.cloud/Flowlyne/](https://oryxen.cloud/Flowlyne/)
